@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182628">
+  <title>La ciudad debajo del agua · Lector</title>
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar" aria-label="Índice del libro">
+    <div class="brand"><span class="brand-mark">✳</span><span>EL RINCÓN DE LECTURA<small>UNA HISTORIA EN CONSTRUCCIÓN</small></span><button class="icon mobile-close" id="closeSidebar" aria-label="Cerrar índice">×</button></div>
+    <div class="book-info"><img src="portada/portada_recortada.png" alt="Portada de La ciudad debajo del agua"><div><span class="eyebrow">ESTÁS LEYENDO</span><h1>La ciudad<br>debajo del agua</h1><p>La altura de los vivos</p><span class="book-badge">LIBRO I <span>✦</span> EN CURSO</span></div></div>
+    <a class="guide-entry" href="guia.html"><span>✧</span><span><strong>Biblia de la saga</strong><small>PLAN DE TRABAJO · CONTIENE GIROS</small></span><span class="guide-arrow">↗</span></a>
+    <div class="sidebar-rule"></div>
+    <div class="index-heading"><span>ÍNDICE</span><span>✦</span></div>
+    <div class="edition-control"><label for="edition">VERSIÓN DE LA HISTORIA</label><select id="edition"><option value="actual">Versión actual</option><option value="original">Primera versión</option></select></div>
+    <nav id="chapters" class="chapters" aria-label="Capítulos"></nav>
+    <div class="sidebar-bottom"><span class="ornament">✳</span><p>Una historia escrita por <strong>Arena.ai</strong><br>y dirigida por <strong>Cristian Vijande</strong></p></div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="main">
+    <header class="topbar"><div class="top-left"><button class="icon menu-button" id="openSidebar" aria-label="Abrir índice">☰</button><span class="breadcrumb">LIBRO I <b>/</b> <span id="headerSection">LOS PISOS QUE QUEDAN</span></span></div><div class="top-right"><a class="top-guide-link" href="guia.html">Biblia de la saga <span>↗</span></a><span class="reading-label">TU ESPACIO DE LECTURA</span><span class="sun">☼</span></div></header>
+    <section class="reader-area">
+      <div class="reader-heading"><div><div class="eyebrow gold">UNA NOVELA POR ENTREGAS <span>✦</span></div><h2>Entre páginas y mareas<span>.</span></h2><p>Un lugar tranquilo para perderse en la historia.</p></div><div class="heading-flourish">✳</div></div>
+      <div class="toolbar"><div class="toolbar-left"><span class="toolbar-icon">▤</span><span id="chapterLabel">Preparando tu lectura</span></div><div class="toolbar-controls"><a class="expanded-guide-link" href="guia.html" title="Abrir biblia de la saga">Biblia ↗</a><button id="expandReader" class="expand-button" aria-pressed="false" title="Ampliar zona de lectura"><span aria-hidden="true">⛶</span> <span class="expand-text">Ampliar lectura</span></button><div class="font-control" aria-label="Tamaño de letra"><button id="zoomOut" aria-label="Reducir tamaño de letra">A<span>−</span></button><span id="zoomLabel">100%</span><button id="zoomIn" aria-label="Aumentar tamaño de letra">A<span>+</span></button></div></div></div>
+      <div class="book-frame"><div class="page-edge edge-one"></div><div class="page-edge edge-two"></div><article class="page" id="page" aria-label="Página del libro" tabindex="0"><div class="page-top"><span>LA CIUDAD DEBAJO DEL AGUA</span><span>✦</span><span>LIBRO I</span></div><div class="page-body" id="pageBody"><p>Cargando la historia…</p></div><div class="page-bottom"><span>✦</span><span id="pageNumber">—</span><span>✦</span></div></article></div>
+      <div class="pagination"><button class="page-button" id="previous"><span>←</span> <span class="button-text">Página anterior</span></button><div class="progress-wrap"><div id="pageCount">Página — de —</div><div class="progress-track"><div id="progress"></div></div></div><button class="page-button next" id="next"><span class="button-text">Página siguiente</span> <span>→</span></button></div>
+      <footer>HECHO PARA LEER SIN PRISA <span>✦</span> TU PROGRESO SE GUARDA EN ESTE DISPOSITIVO</footer>
+    </section>
+  </main>
+</div>
+<script src="app.js?v=3"></script>
+</body></html>
